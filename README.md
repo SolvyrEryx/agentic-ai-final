@@ -10,7 +10,7 @@
 | | |
 |---|---|
 | **Team** | Rahul J (1CR24AD092) · Naina John (1CR24AD071) |
-| **Deployed app** | `<paste the Streamlit Community Cloud URL here after deploying>` |
+| **Deployment** | Docker package - `Dockerfile` + `docker-compose.yml` ([Section 13](#13-deployment)); can also be hosted on Streamlit Community Cloud |
 | **Framework** | LangGraph (StateGraph, conditional edges, `interrupt()` human-in-the-loop, SQLite checkpoints) |
 | **LLM / embeddings** | Google Gemini (`gemini-3.8-flash`, `gemini-embedding-001`), configurable. A built-in **offline mode** runs everything without a key |
 | **Vector store** | ChromaDB (persistent, cosine similarity) |
@@ -292,7 +292,7 @@ the content can be reviewed and edited as text, and page numbers stay stable for
 runs in offline mode). You can get a key from Google AI Studio.
 
 ```bash
-git clone <this-repository-url>
+git clone https://github.com/SolvyrEryx/agentic-ai-final.git
 cd <repository-folder>
 
 python -m venv .venv
