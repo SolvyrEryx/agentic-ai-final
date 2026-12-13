@@ -9,7 +9,7 @@
 
 | | |
 |---|---|
-| **Team** | `<Member 1 name - USN>` · `<Member 2 name - USN>` · `<Member 3 name - USN>` |
+| **Team** | Rahul J (1CR24AD092) · Naina John (1CR24AD071) |
 | **Deployed app** | `<paste the Streamlit Community Cloud URL here after deploying>` |
 | **Framework** | LangGraph (StateGraph, conditional edges, `interrupt()` human-in-the-loop, SQLite checkpoints) |
 | **LLM / embeddings** | Google Gemini (`gemini-3.8-flash`, `gemini-embedding-001`), configurable. A built-in **offline mode** runs everything without a key |
