@@ -1,0 +1,12 @@
+# Normalise text files to LF in the repository
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+Dockerfile text eol=lf
+
+# Binary files - never convert line endings
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary

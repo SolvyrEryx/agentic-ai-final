@@ -1,0 +1,55 @@
+{
+  "scenario": "7_out_of_scope",
+  "result": {
+    "query": "Can you recommend a good pizza place near me?",
+    "demo_overpromise": false,
+    "triage": {
+      "category": "out_of_scope",
+      "product_model": null,
+      "error_codes": [],
+      "purchase_info": null,
+      "symptoms": "Can you recommend a good pizza place near me?",
+      "customer_demands": [],
+      "needs_clarification": false,
+      "clarifying_question": null,
+      "search_query": "Can you recommend a good pizza place near me?",
+      "reasoning": "No Nimbus R7 product terms found."
+    },
+    "revision_count": 0,
+    "status": "out_of_scope",
+    "final_answer": "I'm the Nimbus R7 support assistant, so I can only help with the Nimbus R7 robot vacuum - troubleshooting, error codes, maintenance, charging, connectivity and warranty questions.",
+    "citations": [],
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=out_of_scope, error_codes=[], demands=[] -> out_of_scope",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "out_of_scope",
+            "product_model": null,
+            "error_codes": [],
+            "purchase_info": null,
+            "symptoms": "Can you recommend a good pizza place near me?",
+            "customer_demands": [],
+            "needs_clarification": false,
+            "clarifying_question": null,
+            "search_query": "Can you recommend a good pizza place near me?",
+            "reasoning": "No Nimbus R7 product terms found."
+          }
+        }
+      },
+      {
+        "agent": "Responder",
+        "action": "sent final answer",
+        "summary": "status=out_of_scope",
+        "ms": 0,
+        "data": {}
+      }
+    ],
+    "thread_id": "d8a604daf3104f17be948ca37aa2f0af",
+    "awaiting_human": false
+  },
+  "after_human_review": null
+}

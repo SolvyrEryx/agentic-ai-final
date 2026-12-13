@@ -1,0 +1,17 @@
+# docker compose up --build      ->  http://localhost:8501
+# Put GEMINI_API_KEY in .env (copied from .env.example) to use Gemini; without it the app runs in offline mode.
+services:
+  fixpilot:
+    build: .
+    image: fixpilot:latest
+    ports:
+      - "8501:8501"
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - fixpilot-data:/app/data   # keeps the vector index, tickets and checkpoints between restarts
+    restart: unless-stopped
+
+volumes:
+  fixpilot-data:

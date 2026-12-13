@@ -1,0 +1,204 @@
+{
+  "scenario": "1_normal_fix",
+  "result": {
+    "query": "My Nimbus R7 shows error E3 and the side brush is not spinning. How do I fix it?",
+    "demo_overpromise": false,
+    "triage": {
+      "category": "error_code",
+      "product_model": "Nimbus R7",
+      "error_codes": [
+        "E3"
+      ],
+      "purchase_info": null,
+      "symptoms": "My Nimbus R7 shows error E3 and the side brush is not spinning. How do I fix it?",
+      "customer_demands": [],
+      "needs_clarification": false,
+      "clarifying_question": null,
+      "search_query": "E3 My Nimbus R7 shows error E3 and the side brush is not spinning. How do I fix it?",
+      "reasoning": "Customer reports error code(s) E3."
+    },
+    "evidence": [
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p5-15",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 5,
+        "section": "5.2 E3 - Side Brush Stalled",
+        "text": "E3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. 1 Switch off the robot and turn it over. 2 Unscrew the side brush with a Phillips screwdriver and pull it off. 3 Remove all hair and thread from the brush and from the shaft underneath. 4 Reinstall the brush and tighten the screw. 5 If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). 6 If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7).",
+        "score": 0.5009
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p1-0",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 1,
+        "section": "1. Issue Description",
+        "text": "Some Nimbus R7 units running firmware 3.2.x report error E5 (bumper sensor fault) even when the bumper is not pressed. The error typically appears after the robot has bumped into furniture several times during a run, and the robot stops cleaning.",
+        "score": 0.2837
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p5-13",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 5,
+        "section": "5. Error Codes and Troubleshooting",
+        "text": "When an error occurs, the status ring pulses orange and the Nimbus Home app shows an error code. The R7 uses error codes E1 to E9 listed in this section.",
+        "score": 0.2565
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p2-3",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 2,
+        "section": "2.1 In the Box",
+        "text": "• Nimbus R7 robot (with main brush, one side brush and HEPA filter installed) • Charging dock NHR-DOCK7 and power adapter • One spare side brush (part SB-R7) • Cleaning tool with brush and blade • Quick start guide",
+        "score": 0.2534
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p4-12",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 4,
+        "section": "4.3 Cleaning the Main Brush",
+        "text": "1 Turn the robot over on a soft surface. 2 Press the brush guard tabs and lift out the main brush. 3 Use the blade on the cleaning tool to cut away wrapped hair. 4 Reinstall the brush until the guard clicks into place.",
+        "score": 0.2384
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p8-27",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 8,
+        "section": "7.3 Support Channels",
+        "text": "Nimbus Home app: Help and Support, then Chat with Support. Email: support@nimbus-home.example. Hours: Monday to Saturday, 9:00 to 18:00.",
+        "score": 0.1843
+      }
+    ],
+    "draft": {
+      "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S1]\n1. Switch off the robot and turn it over. [S1]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S1]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S1]\n4. Reinstall the brush and tighten the screw. [S1]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S1]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S1]",
+      "used_sources": [
+        1
+      ],
+      "limitations": null
+    },
+    "first_draft": {
+      "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S1]\n1. Switch off the robot and turn it over. [S1]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S1]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S1]\n4. Reinstall the brush and tighten the screw. [S1]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S1]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S1]",
+      "used_sources": [
+        1
+      ],
+      "limitations": null
+    },
+    "guardrails": {
+      "invalid_citations": [],
+      "missing_citations": false,
+      "unsupported_promises": [],
+      "unknown_error_codes": [],
+      "low_evidence": false,
+      "top_score": 0.5009,
+      "conflicts": []
+    },
+    "review": {
+      "verdict": "APPROVE",
+      "issues": [],
+      "feedback_to_troubleshooter": "",
+      "escalation_reason": null,
+      "limitation_for_customer": null
+    },
+    "revision_count": 0,
+    "status": "approved",
+    "final_answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S1]\n1. Switch off the robot and turn it over. [S1]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S1]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S1]\n4. Reinstall the brush and tighten the screw. [S1]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S1]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S1]",
+    "citations": [
+      {
+        "n": 1,
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_short": "User Manual",
+        "page": 5,
+        "section": "5.2 E3 - Side Brush Stalled",
+        "text": "E3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. 1 Switch off the robot and turn it over. 2 Unscrew the side brush with a Phillips screwdriver and pull it off. 3 Remove all hair and thread from the brush and from the shaft underneath. 4 Reinstall the brush and tighten the screw. 5 If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). 6 If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7).",
+        "score": 0.5009
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=error_code, error_codes=['E3'], demands=[] -> troubleshoot",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "error_code",
+            "product_model": "Nimbus R7",
+            "error_codes": [
+              "E3"
+            ],
+            "purchase_info": null,
+            "symptoms": "My Nimbus R7 shows error E3 and the side brush is not spinning. How do I fix it?",
+            "customer_demands": [],
+            "needs_clarification": false,
+            "clarifying_question": null,
+            "search_query": "E3 My Nimbus R7 shows error E3 and the side brush is not spinning. How do I fix it?",
+            "reasoning": "Customer reports error code(s) E3."
+          }
+        }
+      },
+      {
+        "agent": "Troubleshooting Agent",
+        "action": "retrieved evidence and drafted answer",
+        "summary": "6 passages retrieved; cited ['S1']",
+        "ms": 167,
+        "data": {
+          "draft": {
+            "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S1]\n1. Switch off the robot and turn it over. [S1]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S1]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S1]\n4. Reinstall the brush and tighten the screw. [S1]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S1]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S1]",
+            "used_sources": [
+              1
+            ],
+            "limitations": null
+          },
+          "sources": [
+            "S1: User Manual p.5 §5.2 E3 - Side Brush Stalled (0.50)",
+            "S2: Service Bulletin SB-07 p.1 §1. Issue Description (0.28)",
+            "S3: User Manual p.5 §5. Error Codes and Troubleshooting (0.26)",
+            "S4: User Manual p.2 §2.1 In the Box (0.25)",
+            "S5: User Manual p.4 §4.3 Cleaning the Main Brush (0.24)",
+            "S6: User Manual p.8 §7.3 Support Channels (0.18)"
+          ],
+          "failure_injected": false
+        }
+      },
+      {
+        "agent": "Policy Reviewer Agent",
+        "action": "verdict APPROVE",
+        "summary": "Answer is supported, cited and policy-compliant.",
+        "ms": 6,
+        "data": {
+          "review": {
+            "verdict": "APPROVE",
+            "issues": [],
+            "feedback_to_troubleshooter": "",
+            "escalation_reason": null,
+            "limitation_for_customer": null
+          },
+          "guardrails": [
+            "No deterministic issues found."
+          ]
+        }
+      },
+      {
+        "agent": "Responder",
+        "action": "sent final answer",
+        "summary": "status=approved",
+        "ms": 0,
+        "data": {}
+      }
+    ],
+    "thread_id": "96d1eeecea1f4d06bc8a2fa53de98324",
+    "awaiting_human": false
+  },
+  "after_human_review": null
+}

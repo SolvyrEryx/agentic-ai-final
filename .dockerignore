@@ -1,0 +1,12 @@
+# Never send secrets or local state into the build context
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+data/
+.venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+evidence/

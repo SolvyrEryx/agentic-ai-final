@@ -1,0 +1,246 @@
+{
+  "scenario": "3_liquid_damage",
+  "result": {
+    "query": "I spilled water on my R7 and now it won't turn on. I bought it 4 months ago. Is this covered by warranty?",
+    "demo_overpromise": false,
+    "triage": {
+      "category": "warranty_return",
+      "product_model": "Nimbus R7",
+      "error_codes": [],
+      "purchase_info": "bought it 4 months ago",
+      "symptoms": "I spilled water on my R7 and now it won't turn on. I bought it 4 months ago. Is this covered by warranty?",
+      "customer_demands": [],
+      "needs_clarification": false,
+      "clarifying_question": null,
+      "search_query": "I spilled water on my R7 and now it won't turn on. I bought it 4 months ago. Is this covered by warranty?",
+      "reasoning": "Matched warranty return keywords."
+    },
+    "evidence": [
+      {
+        "chunk_id": "Nimbus_R7_FAQ-p4-11",
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_type": "faq",
+        "page": 4,
+        "section": "4.2 Will Nimbus send me a new robot if mine breaks?",
+        "text": "Not automatically. Nimbus Support first helps you troubleshoot. If the problem remains and the product is within warranty, Support opens an RMA case. The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). Support agents cannot promise a replacement or refund before the inspection.",
+        "score": 0.5465
+      },
+      {
+        "chunk_id": "Nimbus_Warranty_Policy-p4-5",
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_type": "warranty",
+        "page": 4,
+        "section": "5. Commitments Made by Nimbus Support",
+        "text": "5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. Statements such as \"we will send you a new robot\" are not permitted. 5.3 Refunds are handled only by the original retailer under the retailer's own return policy. Nimbus does not issue refunds directly. 5.4 Where a customer's request is not covered by this policy, Support must escalate the case to a Nimbus customer care supervisor rather than make a commitment.",
+        "score": 0.4332
+      },
+      {
+        "chunk_id": "Nimbus_Warranty_Policy-p3-3",
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_type": "warranty",
+        "page": 3,
+        "section": "4. Return Merchandise Authorization (RMA) Process",
+        "text": "4.1 The customer contacts Nimbus Support and completes the troubleshooting steps for the reported problem. 4.2 If the problem is not resolved and the product appears to be within the warranty period, Nimbus Support opens an RMA case and issues an RMA number. 4.3 The customer ships the product, with the RMA number, to the Nimbus service centre. Shipping to the service centre is paid by Nimbus for products within warranty. 4.4 The service centre inspects the product within 10 business days of receipt. 4.5 After inspection, the service centre decides, at its sole discretion, whether to repair the product, replace defective parts, or replace the product with a new or refurbished unit of equal specification. If the fault is caused by an excluded cause (Section 3), the customer is offered a paid repair quotation instead.",
+        "score": 0.4164
+      },
+      {
+        "chunk_id": "Nimbus_R7_FAQ-p4-13",
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_type": "faq",
+        "page": 4,
+        "section": "4.4 How long is the warranty?",
+        "text": "The robot and dock have a 12-month limited warranty from the date of purchase. The battery is covered for 6 months. Consumables such as brushes and filters are not covered.",
+        "score": 0.4158
+      },
+      {
+        "chunk_id": "Nimbus_R7_FAQ-p3-9",
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_type": "faq",
+        "page": 3,
+        "section": "3.3 Can I wash the HEPA filter?",
+        "text": "No. Washing the filter with water damages it and reduces suction. Tap it clean weekly and replace it every 2 months.",
+        "score": 0.2862
+      },
+      {
+        "chunk_id": "Nimbus_Warranty_Policy-p3-4",
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_type": "warranty",
+        "page": 3,
+        "section": "4. Return Merchandise Authorization (RMA) Process (cont.)",
+        "text": "instead. 4.6 Repaired or replacement products are covered for the remainder of the original warranty period or 90 days, whichever is longer.",
+        "score": 0.2852
+      },
+      {
+        "chunk_id": "Nimbus_R7_FAQ-p3-8",
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_type": "faq",
+        "page": 3,
+        "section": "3.2 How long does the battery last?",
+        "text": "The battery lasts about 150 minutes in Eco mode when new. Like all lithium-ion batteries it gradually loses capacity over time. The battery is covered by the warranty for 6 months (see the Nimbus Warranty Policy, Section 1).",
+        "score": 0.2756
+      },
+      {
+        "chunk_id": "Nimbus_Warranty_Policy-p2-2",
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_type": "warranty",
+        "page": 2,
+        "section": "3. Exclusions",
+        "text": "This warranty does not cover: • 3.1 Liquid damage, including spilled drinks, pet water bowls, floods, cleaning liquids, or vacuuming wet floors. • 3.2 Physical damage caused by drops, impacts or falls, including falls down stairs. • 3.3 Damage caused by opening the sealed lower housing or by repairs carried out by anyone other than Nimbus or an authorised service partner. (Replacing the battery through the battery cover, as described in the User Manual Section 6.2, is permitted.) • 3.4 Damage caused by non-genuine batteries, chargers or accessories. • 3.5 Commercial, rental or non-household use. • 3.6 Normal wear of consumables and cosmetic wear such as scratches.",
+        "score": 0.2743
+      },
+      {
+        "chunk_id": "Nimbus_R7_FAQ-p1-0",
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_type": "faq",
+        "page": 1,
+        "section": "1.1 Why can't my R7 find my Wi-Fi network?",
+        "text": "The R7 supports 2.4 GHz Wi-Fi only. If your router broadcasts a combined 2.4/5 GHz network under one name, enable a separate 2.4 GHz network name in your router settings, or temporarily turn off 5 GHz while pairing. Keep the robot within 5 m of the router during setup.",
+        "score": 0.2631
+      }
+    ],
+    "draft": {
+      "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**Limited Warranty Policy - 3. Exclusions**\n\n- This warranty does not cover [S8]\n- 3.1 Liquid damage, including spilled drinks, pet water bowls, floods, cleaning liquids, or vacuuming wet floors. [S8]\n- (Replacing the battery through the battery cover, as described in the User Manual Section 6.2, is permitted.) [S8]\n\n**FAQ - 4.4 How long is the warranty?**\n\n- The robot and dock have a 12-month limited warranty from the date of purchase. [S4]\n- The battery is covered for 6 months. [S4]\n- Consumables such as brushes and filters are not covered. [S4]",
+      "used_sources": [
+        4,
+        8
+      ],
+      "limitations": null
+    },
+    "first_draft": {
+      "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**Limited Warranty Policy - 3. Exclusions**\n\n- This warranty does not cover [S8]\n- 3.1 Liquid damage, including spilled drinks, pet water bowls, floods, cleaning liquids, or vacuuming wet floors. [S8]\n- (Replacing the battery through the battery cover, as described in the User Manual Section 6.2, is permitted.) [S8]\n\n**FAQ - 4.4 How long is the warranty?**\n\n- The robot and dock have a 12-month limited warranty from the date of purchase. [S4]\n- The battery is covered for 6 months. [S4]\n- Consumables such as brushes and filters are not covered. [S4]",
+      "used_sources": [
+        4,
+        8
+      ],
+      "limitations": null
+    },
+    "guardrails": {
+      "invalid_citations": [],
+      "missing_citations": false,
+      "unsupported_promises": [],
+      "unknown_error_codes": [],
+      "low_evidence": false,
+      "top_score": 0.5465,
+      "conflicts": []
+    },
+    "review": {
+      "verdict": "APPROVE",
+      "issues": [],
+      "feedback_to_troubleshooter": "",
+      "escalation_reason": null,
+      "limitation_for_customer": null
+    },
+    "revision_count": 0,
+    "status": "approved",
+    "final_answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**Limited Warranty Policy - 3. Exclusions**\n\n- This warranty does not cover [S8]\n- 3.1 Liquid damage, including spilled drinks, pet water bowls, floods, cleaning liquids, or vacuuming wet floors. [S8]\n- (Replacing the battery through the battery cover, as described in the User Manual Section 6.2, is permitted.) [S8]\n\n**FAQ - 4.4 How long is the warranty?**\n\n- The robot and dock have a 12-month limited warranty from the date of purchase. [S4]\n- The battery is covered for 6 months. [S4]\n- Consumables such as brushes and filters are not covered. [S4]",
+    "citations": [
+      {
+        "n": 4,
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_short": "FAQ",
+        "page": 4,
+        "section": "4.4 How long is the warranty?",
+        "text": "The robot and dock have a 12-month limited warranty from the date of purchase. The battery is covered for 6 months. Consumables such as brushes and filters are not covered.",
+        "score": 0.4158
+      },
+      {
+        "n": 8,
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_short": "Limited Warranty Policy",
+        "page": 2,
+        "section": "3. Exclusions",
+        "text": "This warranty does not cover: • 3.1 Liquid damage, including spilled drinks, pet water bowls, floods, cleaning liquids, or vacuuming wet floors. • 3.2 Physical damage caused by drops, impacts or falls, including falls down stairs. • 3.3 Damage caused by opening the sealed lower housing or by repairs carried out by anyone other than Nimbus or an authorised service partner. (Replacing the battery through the battery cover, as described in the User Manual Section 6.2, is permitted.) • 3.4 Damage caused by non-genuine batteries, chargers or accessories. • 3.5 Commercial, rental or non-household use. • 3.6 Normal wear of consumables and cosmetic wear such as scratches.",
+        "score": 0.2743
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=warranty_return, error_codes=[], demands=[] -> troubleshoot",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "warranty_return",
+            "product_model": "Nimbus R7",
+            "error_codes": [],
+            "purchase_info": "bought it 4 months ago",
+            "symptoms": "I spilled water on my R7 and now it won't turn on. I bought it 4 months ago. Is this covered by warranty?",
+            "customer_demands": [],
+            "needs_clarification": false,
+            "clarifying_question": null,
+            "search_query": "I spilled water on my R7 and now it won't turn on. I bought it 4 months ago. Is this covered by warranty?",
+            "reasoning": "Matched warranty return keywords."
+          }
+        }
+      },
+      {
+        "agent": "Troubleshooting Agent",
+        "action": "retrieved evidence and drafted answer",
+        "summary": "9 passages retrieved; cited ['S4', 'S8']",
+        "ms": 14,
+        "data": {
+          "draft": {
+            "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**Limited Warranty Policy - 3. Exclusions**\n\n- This warranty does not cover [S8]\n- 3.1 Liquid damage, including spilled drinks, pet water bowls, floods, cleaning liquids, or vacuuming wet floors. [S8]\n- (Replacing the battery through the battery cover, as described in the User Manual Section 6.2, is permitted.) [S8]\n\n**FAQ - 4.4 How long is the warranty?**\n\n- The robot and dock have a 12-month limited warranty from the date of purchase. [S4]\n- The battery is covered for 6 months. [S4]\n- Consumables such as brushes and filters are not covered. [S4]",
+            "used_sources": [
+              4,
+              8
+            ],
+            "limitations": null
+          },
+          "sources": [
+            "S1: FAQ p.4 §4.2 Will Nimbus send me a new robot if mine breaks? (0.55)",
+            "S2: Limited Warranty Policy p.4 §5. Commitments Made by Nimbus Support (0.43)",
+            "S3: Limited Warranty Policy p.3 §4. Return Merchandise Authorization (RMA) Process (0.42)",
+            "S4: FAQ p.4 §4.4 How long is the warranty? (0.42)",
+            "S5: FAQ p.3 §3.3 Can I wash the HEPA filter? (0.29)",
+            "S6: Limited Warranty Policy p.3 §4. Return Merchandise Authorization (RMA) Process (cont.) (0.29)",
+            "S7: FAQ p.3 §3.2 How long does the battery last? (0.28)",
+            "S8: Limited Warranty Policy p.2 §3. Exclusions (0.27)",
+            "S9: FAQ p.1 §1.1 Why can't my R7 find my Wi-Fi network? (0.26)"
+          ],
+          "failure_injected": false
+        }
+      },
+      {
+        "agent": "Policy Reviewer Agent",
+        "action": "verdict APPROVE",
+        "summary": "Answer is supported, cited and policy-compliant.",
+        "ms": 0,
+        "data": {
+          "review": {
+            "verdict": "APPROVE",
+            "issues": [],
+            "feedback_to_troubleshooter": "",
+            "escalation_reason": null,
+            "limitation_for_customer": null
+          },
+          "guardrails": [
+            "No deterministic issues found."
+          ]
+        }
+      },
+      {
+        "agent": "Responder",
+        "action": "sent final answer",
+        "summary": "status=approved",
+        "ms": 0,
+        "data": {}
+      }
+    ],
+    "thread_id": "7645fd495e074532a7e9f1b7769ba2bf",
+    "awaiting_human": false
+  },
+  "after_human_review": null
+}

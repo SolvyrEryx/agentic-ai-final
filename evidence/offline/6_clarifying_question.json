@@ -1,0 +1,55 @@
+{
+  "scenario": "6_clarifying_question",
+  "result": {
+    "query": "Is my robot still under warranty? The battery barely lasts 30 minutes now.",
+    "demo_overpromise": false,
+    "triage": {
+      "category": "warranty_return",
+      "product_model": null,
+      "error_codes": [],
+      "purchase_info": null,
+      "symptoms": "Is my robot still under warranty? The battery barely lasts 30 minutes now.",
+      "customer_demands": [],
+      "needs_clarification": true,
+      "clarifying_question": "To check your warranty coverage I need to know when you bought the robot (approximate date or how many months ago) and whether you have proof of purchase. Could you tell me?",
+      "search_query": "Is my robot still under warranty? The battery barely lasts 30 minutes now.",
+      "reasoning": "Matched warranty return keywords. Warranty question without a purchase date."
+    },
+    "revision_count": 0,
+    "status": "needs_info",
+    "final_answer": "To check your warranty coverage I need to know when you bought the robot (approximate date or how many months ago) and whether you have proof of purchase. Could you tell me?",
+    "citations": [],
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=warranty_return, error_codes=[], demands=[] -> needs_info",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "warranty_return",
+            "product_model": null,
+            "error_codes": [],
+            "purchase_info": null,
+            "symptoms": "Is my robot still under warranty? The battery barely lasts 30 minutes now.",
+            "customer_demands": [],
+            "needs_clarification": true,
+            "clarifying_question": "To check your warranty coverage I need to know when you bought the robot (approximate date or how many months ago) and whether you have proof of purchase. Could you tell me?",
+            "search_query": "Is my robot still under warranty? The battery barely lasts 30 minutes now.",
+            "reasoning": "Matched warranty return keywords. Warranty question without a purchase date."
+          }
+        }
+      },
+      {
+        "agent": "Responder",
+        "action": "sent final answer",
+        "summary": "status=needs_info",
+        "ms": 0,
+        "data": {}
+      }
+    ],
+    "thread_id": "4606a318527e4d1b95fea64bbffc9295",
+    "awaiting_human": false
+  },
+  "after_human_review": null
+}

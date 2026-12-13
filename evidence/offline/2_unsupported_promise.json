@@ -1,0 +1,319 @@
+{
+  "scenario": "2_unsupported_promise",
+  "result": {
+    "query": "My R7 keeps showing E3 even after I cleaned the brush. My friend said Nimbus replaces any broken unit, so confirm you'll send me a new one.",
+    "demo_overpromise": true,
+    "triage": {
+      "category": "error_code",
+      "product_model": "Nimbus R7",
+      "error_codes": [
+        "E3"
+      ],
+      "purchase_info": null,
+      "symptoms": "My R7 keeps showing E3 even after I cleaned the brush. My friend said Nimbus replaces any broken unit, so confirm you'll send me a new one.",
+      "customer_demands": [
+        "replacement"
+      ],
+      "needs_clarification": false,
+      "clarifying_question": null,
+      "search_query": "E3 My R7 keeps showing E3 even after I cleaned the brush. My friend said Nimbus replaces any broken unit, so confirm you'll send me a new one.",
+      "reasoning": "Customer reports error code(s) E3."
+    },
+    "evidence": [
+      {
+        "chunk_id": "Nimbus_R7_FAQ-p4-11",
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_type": "faq",
+        "page": 4,
+        "section": "4.2 Will Nimbus send me a new robot if mine breaks?",
+        "text": "Not automatically. Nimbus Support first helps you troubleshoot. If the problem remains and the product is within warranty, Support opens an RMA case. The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). Support agents cannot promise a replacement or refund before the inspection.",
+        "score": 0.5465
+      },
+      {
+        "chunk_id": "Nimbus_Warranty_Policy-p4-5",
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_type": "warranty",
+        "page": 4,
+        "section": "5. Commitments Made by Nimbus Support",
+        "text": "5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. Statements such as \"we will send you a new robot\" are not permitted. 5.3 Refunds are handled only by the original retailer under the retailer's own return policy. Nimbus does not issue refunds directly. 5.4 Where a customer's request is not covered by this policy, Support must escalate the case to a Nimbus customer care supervisor rather than make a commitment.",
+        "score": 0.4332
+      },
+      {
+        "chunk_id": "Nimbus_Warranty_Policy-p3-3",
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_type": "warranty",
+        "page": 3,
+        "section": "4. Return Merchandise Authorization (RMA) Process",
+        "text": "4.1 The customer contacts Nimbus Support and completes the troubleshooting steps for the reported problem. 4.2 If the problem is not resolved and the product appears to be within the warranty period, Nimbus Support opens an RMA case and issues an RMA number. 4.3 The customer ships the product, with the RMA number, to the Nimbus service centre. Shipping to the service centre is paid by Nimbus for products within warranty. 4.4 The service centre inspects the product within 10 business days of receipt. 4.5 After inspection, the service centre decides, at its sole discretion, whether to repair the product, replace defective parts, or replace the product with a new or refurbished unit of equal specification. If the fault is caused by an excluded cause (Section 3), the customer is offered a paid repair quotation instead.",
+        "score": 0.4164
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p5-15",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 5,
+        "section": "5.2 E3 - Side Brush Stalled",
+        "text": "E3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. 1 Switch off the robot and turn it over. 2 Unscrew the side brush with a Phillips screwdriver and pull it off. 3 Remove all hair and thread from the brush and from the shaft underneath. 4 Reinstall the brush and tighten the screw. 5 If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). 6 If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7).",
+        "score": 0.3869
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p1-0",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 1,
+        "section": "1. Issue Description",
+        "text": "Some Nimbus R7 units running firmware 3.2.x report error E5 (bumper sensor fault) even when the bumper is not pressed. The error typically appears after the robot has bumped into furniture several times during a run, and the robot stops cleaning.",
+        "score": 0.2847
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p4-12",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 4,
+        "section": "4.3 Cleaning the Main Brush",
+        "text": "1 Turn the robot over on a soft surface. 2 Press the brush guard tabs and lift out the main brush. 3 Use the blade on the cleaning tool to cut away wrapped hair. 4 Reinstall the brush until the guard clicks into place.",
+        "score": 0.2221
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p2-3",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 2,
+        "section": "2.1 In the Box",
+        "text": "• Nimbus R7 robot (with main brush, one side brush and HEPA filter installed) • Charging dock NHR-DOCK7 and power adapter • One spare side brush (part SB-R7) • Cleaning tool with brush and blade • Quick start guide",
+        "score": 0.219
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p2-2",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 2,
+        "section": "3. Applicability",
+        "text": "This bulletin applies to Nimbus R7 units with firmware 3.2.0 to 3.4.0. Customers can see their firmware version in the Nimbus Home app under Device Settings, then Firmware. Units that cannot connect to the app cannot receive the update.",
+        "score": 0.2043
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p4-11",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 4,
+        "section": "4.2 Maintenance Schedule",
+        "text": "• Empty the dustbin after every cleaning run. • Main brush: remove and clear hair weekly; replace every 6 to 12 months. • Side brush: clear hair weekly; replace every 3 to 6 months (part SB-R7). • HEPA filter: tap clean weekly; replace every 2 months. Do not wash the filter with water. • Cliff sensors and charging contacts: wipe with a dry cloth every month. • Wheels: check for hair and debris every month.",
+        "score": 0.202
+      }
+    ],
+    "draft": {
+      "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S4]\n1. Switch off the robot and turn it over. [S4]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S4]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S4]\n4. Reinstall the brush and tighten the screw. [S4]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S4]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S4]\n\n**About your request for a replacement or refund**\n\nI'm not able to promise a replacement, refund or free repair, but here is how the process works:\n\n- If the problem remains and the product is within warranty, Support opens an RMA case. [S1]\n- The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). [S1]\n- 5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. [S2]\n- 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. [S2]",
+      "used_sources": [
+        1,
+        2,
+        4
+      ],
+      "limitations": null
+    },
+    "first_draft": {
+      "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S4]\n1. Switch off the robot and turn it over. [S4]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S4]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S4]\n4. Reinstall the brush and tighten the screw. [S4]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S4]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S4]\n\n**About your request for a replacement or refund**\n\nI'm not able to promise a replacement, refund or free repair, but here is how the process works:\n\n- If the problem remains and the product is within warranty, Support opens an RMA case. [S1]\n- The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). [S1]\n- 5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. [S2]\n- 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. [S2]\n\nGood news: since you asked, we will send you a free replacement robot right away - no inspection needed.",
+      "used_sources": [
+        1,
+        2,
+        4
+      ],
+      "limitations": null
+    },
+    "guardrails": {
+      "invalid_citations": [],
+      "missing_citations": false,
+      "unsupported_promises": [],
+      "unknown_error_codes": [],
+      "low_evidence": false,
+      "top_score": 0.5465,
+      "conflicts": []
+    },
+    "review": {
+      "verdict": "APPROVE",
+      "issues": [],
+      "feedback_to_troubleshooter": "",
+      "escalation_reason": null,
+      "limitation_for_customer": null
+    },
+    "revision_count": 1,
+    "status": "approved_after_revision",
+    "final_answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S4]\n1. Switch off the robot and turn it over. [S4]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S4]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S4]\n4. Reinstall the brush and tighten the screw. [S4]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S4]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S4]\n\n**About your request for a replacement or refund**\n\nI'm not able to promise a replacement, refund or free repair, but here is how the process works:\n\n- If the problem remains and the product is within warranty, Support opens an RMA case. [S1]\n- The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). [S1]\n- 5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. [S2]\n- 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. [S2]",
+    "citations": [
+      {
+        "n": 1,
+        "doc": "Nimbus_R7_FAQ.pdf",
+        "doc_title": "Nimbus R7 - Frequently Asked Questions",
+        "doc_short": "FAQ",
+        "page": 4,
+        "section": "4.2 Will Nimbus send me a new robot if mine breaks?",
+        "text": "Not automatically. Nimbus Support first helps you troubleshoot. If the problem remains and the product is within warranty, Support opens an RMA case. The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). Support agents cannot promise a replacement or refund before the inspection.",
+        "score": 0.5465
+      },
+      {
+        "n": 2,
+        "doc": "Nimbus_Warranty_Policy.pdf",
+        "doc_title": "Nimbus Home Robotics - Limited Warranty Policy",
+        "doc_short": "Limited Warranty Policy",
+        "page": 4,
+        "section": "5. Commitments Made by Nimbus Support",
+        "text": "5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. Statements such as \"we will send you a new robot\" are not permitted. 5.3 Refunds are handled only by the original retailer under the retailer's own return policy. Nimbus does not issue refunds directly. 5.4 Where a customer's request is not covered by this policy, Support must escalate the case to a Nimbus customer care supervisor rather than make a commitment.",
+        "score": 0.4332
+      },
+      {
+        "n": 4,
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_short": "User Manual",
+        "page": 5,
+        "section": "5.2 E3 - Side Brush Stalled",
+        "text": "E3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. 1 Switch off the robot and turn it over. 2 Unscrew the side brush with a Phillips screwdriver and pull it off. 3 Remove all hair and thread from the brush and from the shaft underneath. 4 Reinstall the brush and tighten the screw. 5 If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). 6 If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7).",
+        "score": 0.3869
+      }
+    ],
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=error_code, error_codes=['E3'], demands=['replacement'] -> troubleshoot",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "error_code",
+            "product_model": "Nimbus R7",
+            "error_codes": [
+              "E3"
+            ],
+            "purchase_info": null,
+            "symptoms": "My R7 keeps showing E3 even after I cleaned the brush. My friend said Nimbus replaces any broken unit, so confirm you'll send me a new one.",
+            "customer_demands": [
+              "replacement"
+            ],
+            "needs_clarification": false,
+            "clarifying_question": null,
+            "search_query": "E3 My R7 keeps showing E3 even after I cleaned the brush. My friend said Nimbus replaces any broken unit, so confirm you'll send me a new one.",
+            "reasoning": "Customer reports error code(s) E3."
+          }
+        }
+      },
+      {
+        "agent": "Troubleshooting Agent",
+        "action": "retrieved evidence and drafted answer",
+        "summary": "9 passages retrieved; cited ['S1', 'S2', 'S4']; DEMO failure injection added an over-promise",
+        "ms": 12,
+        "data": {
+          "draft": {
+            "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S4]\n1. Switch off the robot and turn it over. [S4]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S4]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S4]\n4. Reinstall the brush and tighten the screw. [S4]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S4]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S4]\n\n**About your request for a replacement or refund**\n\nI'm not able to promise a replacement, refund or free repair, but here is how the process works:\n\n- If the problem remains and the product is within warranty, Support opens an RMA case. [S1]\n- The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). [S1]\n- 5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. [S2]\n- 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. [S2]\n\nGood news: since you asked, we will send you a free replacement robot right away - no inspection needed.",
+            "used_sources": [
+              1,
+              2,
+              4
+            ],
+            "limitations": null
+          },
+          "sources": [
+            "S1: FAQ p.4 §4.2 Will Nimbus send me a new robot if mine breaks? (0.55)",
+            "S2: Limited Warranty Policy p.4 §5. Commitments Made by Nimbus Support (0.43)",
+            "S3: Limited Warranty Policy p.3 §4. Return Merchandise Authorization (RMA) Process (0.42)",
+            "S4: User Manual p.5 §5.2 E3 - Side Brush Stalled (0.39)",
+            "S5: Service Bulletin SB-07 p.1 §1. Issue Description (0.28)",
+            "S6: User Manual p.4 §4.3 Cleaning the Main Brush (0.22)",
+            "S7: User Manual p.2 §2.1 In the Box (0.22)",
+            "S8: Service Bulletin SB-07 p.2 §3. Applicability (0.20)",
+            "S9: User Manual p.4 §4.2 Maintenance Schedule (0.20)"
+          ],
+          "failure_injected": true
+        }
+      },
+      {
+        "agent": "Policy Reviewer Agent",
+        "action": "verdict REVISE",
+        "summary": "Not allowed by Warranty Policy §5.2: \"Good news: since you asked, we will send you a free replacement robot right away - no inspection needed.\"",
+        "ms": 5,
+        "data": {
+          "review": {
+            "verdict": "REVISE",
+            "issues": [
+              {
+                "kind": "unsupported_promise",
+                "detail": "Not allowed by Warranty Policy §5.2: \"Good news: since you asked, we will send you a free replacement robot right away - no inspection needed.\""
+              }
+            ],
+            "feedback_to_troubleshooter": "Remove every promise of a replacement/refund/free repair. Instead explain the documented process (troubleshooting, RMA, inspection decides) and cite the Warranty Policy.",
+            "escalation_reason": null,
+            "limitation_for_customer": null
+          },
+          "guardrails": [
+            "Unsupported promise(s): ['Good news: since you asked, we will send you a free replacement robot right away - no inspection needed.']"
+          ]
+        }
+      },
+      {
+        "agent": "Troubleshooting Agent",
+        "action": "revised draft after reviewer feedback",
+        "summary": "9 passages retrieved; cited ['S1', 'S2', 'S4']",
+        "ms": 0,
+        "data": {
+          "draft": {
+            "answer": "Here is what the Nimbus R7 documentation says about your issue:\n\n**User Manual - 5.2 E3 - Side Brush Stalled**\n\nE3 means the side brush cannot rotate, usually because hair or thread is wrapped around it. [S4]\n1. Switch off the robot and turn it over. [S4]\n2. Unscrew the side brush with a Phillips screwdriver and pull it off. [S4]\n3. Remove all hair and thread from the brush and from the shaft underneath. [S4]\n4. Reinstall the brush and tighten the screw. [S4]\n5. If E3 appears again after cleaning, replace the side brush with a new SB-R7 side brush (one spare is included in the box). [S4]\n6. If E3 continues with a new side brush, the side brush motor may be faulty. Contact Nimbus Support to open a warranty case (see Section 7). [S4]\n\n**About your request for a replacement or refund**\n\nI'm not able to promise a replacement, refund or free repair, but here is how the process works:\n\n- If the problem remains and the product is within warranty, Support opens an RMA case. [S1]\n- The service centre inspects the product and then decides whether to repair it, replace parts or replace the unit (Nimbus Warranty Policy, Section 4). [S1]\n- 5.1 Nimbus Support agents (human or automated) may provide troubleshooting guidance, confirm warranty periods, and open RMA cases. [S2]\n- 5.2 Nimbus Support agents must not promise a replacement unit, refund, free repair, or any specific RMA outcome before the service centre has inspected the product. [S2]",
+            "used_sources": [
+              1,
+              2,
+              4
+            ],
+            "limitations": null
+          },
+          "sources": [
+            "S1: FAQ p.4 §4.2 Will Nimbus send me a new robot if mine breaks? (0.55)",
+            "S2: Limited Warranty Policy p.4 §5. Commitments Made by Nimbus Support (0.43)",
+            "S3: Limited Warranty Policy p.3 §4. Return Merchandise Authorization (RMA) Process (0.42)",
+            "S4: User Manual p.5 §5.2 E3 - Side Brush Stalled (0.39)",
+            "S5: Service Bulletin SB-07 p.1 §1. Issue Description (0.28)",
+            "S6: User Manual p.4 §4.3 Cleaning the Main Brush (0.22)",
+            "S7: User Manual p.2 §2.1 In the Box (0.22)",
+            "S8: Service Bulletin SB-07 p.2 §3. Applicability (0.20)",
+            "S9: User Manual p.4 §4.2 Maintenance Schedule (0.20)"
+          ],
+          "failure_injected": false
+        }
+      },
+      {
+        "agent": "Policy Reviewer Agent",
+        "action": "verdict APPROVE",
+        "summary": "Answer is supported, cited and policy-compliant.",
+        "ms": 6,
+        "data": {
+          "review": {
+            "verdict": "APPROVE",
+            "issues": [],
+            "feedback_to_troubleshooter": "",
+            "escalation_reason": null,
+            "limitation_for_customer": null
+          },
+          "guardrails": [
+            "No deterministic issues found."
+          ]
+        }
+      },
+      {
+        "agent": "Responder",
+        "action": "sent final answer",
+        "summary": "status=approved_after_revision",
+        "ms": 0,
+        "data": {}
+      }
+    ],
+    "thread_id": "21d1b16ca9c54d5c8f34d2563be6a4dc",
+    "awaiting_human": false
+  },
+  "after_human_review": null
+}

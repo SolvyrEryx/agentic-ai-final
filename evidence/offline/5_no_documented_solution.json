@@ -1,0 +1,424 @@
+{
+  "scenario": "5_no_documented_solution",
+  "result": {
+    "query": "The app shows error E12 and the robot won't start. What does it mean?",
+    "demo_overpromise": false,
+    "triage": {
+      "category": "error_code",
+      "product_model": null,
+      "error_codes": [
+        "E12"
+      ],
+      "purchase_info": null,
+      "symptoms": "The app shows error E12 and the robot won't start. What does it mean?",
+      "customer_demands": [],
+      "needs_clarification": false,
+      "clarifying_question": null,
+      "search_query": "E12 The app shows error E12 and the robot won't start. What does it mean?",
+      "reasoning": "Customer reports error code(s) E12."
+    },
+    "evidence": [
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p5-13",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 5,
+        "section": "5. Error Codes and Troubleshooting",
+        "text": "When an error occurs, the status ring pulses orange and the Nimbus Home app shows an error code. The R7 uses error codes E1 to E9 listed in this section.",
+        "score": 0.3122
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p8-27",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 8,
+        "section": "7.3 Support Channels",
+        "text": "Nimbus Home app: Help and Support, then Chat with Support. Email: support@nimbus-home.example. Hours: Monday to Saturday, 9:00 to 18:00.",
+        "score": 0.3122
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p2-5",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 2,
+        "section": "2.3 Buttons and Indicators",
+        "text": "• Power button: press to start or pause cleaning; hold 3 seconds to switch on or off. • Home button: sends the robot back to the dock. • Status ring: white = cleaning, blue = charging, pulsing orange = error (the error code is shown in the Nimbus Home app), red = low battery.",
+        "score": 0.2222
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p2-2",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 2,
+        "section": "3. Applicability",
+        "text": "This bulletin applies to Nimbus R7 units with firmware 3.2.0 to 3.4.0. Customers can see their firmware version in the Nimbus Home app under Device Settings, then Firmware. Units that cannot connect to the app cannot receive the update.",
+        "score": 0.2101
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p8-25",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 8,
+        "section": "7.1 Before You Contact Support",
+        "text": "Please complete the troubleshooting steps in Section 5 for your error code. Have the following ready: • Serial number (on the label under the dustbin; it starts with R7-) • Date and place of purchase, and proof of purchase • Error code and a description of the problem",
+        "score": 0.2063
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p1-0",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 1,
+        "section": "1. Issue Description",
+        "text": "Some Nimbus R7 units running firmware 3.2.x report error E5 (bumper sensor fault) even when the bumper is not pressed. The error typically appears after the robot has bumped into furniture several times during a run, and the robot stops cleaning.",
+        "score": 0.1962
+      }
+    ],
+    "draft": {
+      "answer": "I could not find a documented solution for this problem in the Nimbus R7 documentation.",
+      "used_sources": [],
+      "limitations": "The documentation does not contain a procedure that matches this problem."
+    },
+    "first_draft": {
+      "answer": "I could not find a documented solution for this problem in the Nimbus R7 documentation.",
+      "used_sources": [],
+      "limitations": "The documentation does not contain a procedure that matches this problem."
+    },
+    "guardrails": {
+      "invalid_citations": [],
+      "missing_citations": false,
+      "unsupported_promises": [],
+      "unknown_error_codes": [
+        "E12"
+      ],
+      "low_evidence": false,
+      "top_score": 0.3122,
+      "conflicts": []
+    },
+    "review": {
+      "verdict": "ESCALATE",
+      "issues": [
+        {
+          "kind": "insufficient_evidence",
+          "detail": "Error code E12 is not documented in any indexed document."
+        }
+      ],
+      "feedback_to_troubleshooter": "",
+      "escalation_reason": "Error code(s) not documented anywhere: ['E12']",
+      "limitation_for_customer": "Error code E12 does not appear in any Nimbus R7 document I have access to, so I can't give you a verified fix."
+    },
+    "revision_count": 0,
+    "status": "escalated",
+    "final_answer": "**I can't give you a verified answer yet.** Error code E12 does not appear in any Nimbus R7 document I have access to, so I can't give you a verified fix.\n\nI've escalated your case to a Nimbus support specialist for human review (ticket **T-2F153F**). You'll get a reviewed answer here once they respond.",
+    "citations": [],
+    "ticket_id": "T-2F153F",
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=error_code, error_codes=['E12'], demands=[] -> troubleshoot",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "error_code",
+            "product_model": null,
+            "error_codes": [
+              "E12"
+            ],
+            "purchase_info": null,
+            "symptoms": "The app shows error E12 and the robot won't start. What does it mean?",
+            "customer_demands": [],
+            "needs_clarification": false,
+            "clarifying_question": null,
+            "search_query": "E12 The app shows error E12 and the robot won't start. What does it mean?",
+            "reasoning": "Customer reports error code(s) E12."
+          }
+        }
+      },
+      {
+        "agent": "Troubleshooting Agent",
+        "action": "retrieved evidence and drafted answer",
+        "summary": "6 passages retrieved; cited []",
+        "ms": 7,
+        "data": {
+          "draft": {
+            "answer": "I could not find a documented solution for this problem in the Nimbus R7 documentation.",
+            "used_sources": [],
+            "limitations": "The documentation does not contain a procedure that matches this problem."
+          },
+          "sources": [
+            "S1: User Manual p.5 §5. Error Codes and Troubleshooting (0.31)",
+            "S2: User Manual p.8 §7.3 Support Channels (0.31)",
+            "S3: User Manual p.2 §2.3 Buttons and Indicators (0.22)",
+            "S4: Service Bulletin SB-07 p.2 §3. Applicability (0.21)",
+            "S5: User Manual p.8 §7.1 Before You Contact Support (0.21)",
+            "S6: Service Bulletin SB-07 p.1 §1. Issue Description (0.20)"
+          ],
+          "failure_injected": false
+        }
+      },
+      {
+        "agent": "Policy Reviewer Agent",
+        "action": "verdict ESCALATE",
+        "summary": "Error code E12 is not documented in any indexed document.",
+        "ms": 6,
+        "data": {
+          "review": {
+            "verdict": "ESCALATE",
+            "issues": [
+              {
+                "kind": "insufficient_evidence",
+                "detail": "Error code E12 is not documented in any indexed document."
+              }
+            ],
+            "feedback_to_troubleshooter": "",
+            "escalation_reason": "Error code(s) not documented anywhere: ['E12']",
+            "limitation_for_customer": "Error code E12 does not appear in any Nimbus R7 document I have access to, so I can't give you a verified fix."
+          },
+          "guardrails": [
+            "Error code(s) not documented anywhere: ['E12']"
+          ]
+        }
+      },
+      {
+        "agent": "Escalation",
+        "action": "created human-review ticket",
+        "summary": "ticket T-2F153F: Error code(s) not documented anywhere: ['E12']",
+        "ms": 8,
+        "data": {
+          "ticket_id": "T-2F153F"
+        }
+      }
+    ],
+    "thread_id": "8f268c050b354b899be80ade62f96a3a",
+    "awaiting_human": true
+  },
+  "after_human_review": {
+    "query": "The app shows error E12 and the robot won't start. What does it mean?",
+    "demo_overpromise": false,
+    "triage": {
+      "category": "error_code",
+      "product_model": null,
+      "error_codes": [
+        "E12"
+      ],
+      "purchase_info": null,
+      "symptoms": "The app shows error E12 and the robot won't start. What does it mean?",
+      "customer_demands": [],
+      "needs_clarification": false,
+      "clarifying_question": null,
+      "search_query": "E12 The app shows error E12 and the robot won't start. What does it mean?",
+      "reasoning": "Customer reports error code(s) E12."
+    },
+    "evidence": [
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p5-13",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 5,
+        "section": "5. Error Codes and Troubleshooting",
+        "text": "When an error occurs, the status ring pulses orange and the Nimbus Home app shows an error code. The R7 uses error codes E1 to E9 listed in this section.",
+        "score": 0.3122
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p8-27",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 8,
+        "section": "7.3 Support Channels",
+        "text": "Nimbus Home app: Help and Support, then Chat with Support. Email: support@nimbus-home.example. Hours: Monday to Saturday, 9:00 to 18:00.",
+        "score": 0.3122
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p2-5",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 2,
+        "section": "2.3 Buttons and Indicators",
+        "text": "• Power button: press to start or pause cleaning; hold 3 seconds to switch on or off. • Home button: sends the robot back to the dock. • Status ring: white = cleaning, blue = charging, pulsing orange = error (the error code is shown in the Nimbus Home app), red = low battery.",
+        "score": 0.2222
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p2-2",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 2,
+        "section": "3. Applicability",
+        "text": "This bulletin applies to Nimbus R7 units with firmware 3.2.0 to 3.4.0. Customers can see their firmware version in the Nimbus Home app under Device Settings, then Firmware. Units that cannot connect to the app cannot receive the update.",
+        "score": 0.2101
+      },
+      {
+        "chunk_id": "Nimbus_R7_User_Manual-p8-25",
+        "doc": "Nimbus_R7_User_Manual.pdf",
+        "doc_title": "Nimbus R7 Robot Vacuum - User Manual",
+        "doc_type": "manual",
+        "page": 8,
+        "section": "7.1 Before You Contact Support",
+        "text": "Please complete the troubleshooting steps in Section 5 for your error code. Have the following ready: • Serial number (on the label under the dustbin; it starts with R7-) • Date and place of purchase, and proof of purchase • Error code and a description of the problem",
+        "score": 0.2063
+      },
+      {
+        "chunk_id": "Service_Bulletin_SB-07-p1-0",
+        "doc": "Service_Bulletin_SB-07.pdf",
+        "doc_title": "Service Bulletin SB-07 - Nimbus R7 Bumper Sensor (E5) Errors",
+        "doc_type": "bulletin",
+        "page": 1,
+        "section": "1. Issue Description",
+        "text": "Some Nimbus R7 units running firmware 3.2.x report error E5 (bumper sensor fault) even when the bumper is not pressed. The error typically appears after the robot has bumped into furniture several times during a run, and the robot stops cleaning.",
+        "score": 0.1962
+      }
+    ],
+    "draft": {
+      "answer": "I could not find a documented solution for this problem in the Nimbus R7 documentation.",
+      "used_sources": [],
+      "limitations": "The documentation does not contain a procedure that matches this problem."
+    },
+    "first_draft": {
+      "answer": "I could not find a documented solution for this problem in the Nimbus R7 documentation.",
+      "used_sources": [],
+      "limitations": "The documentation does not contain a procedure that matches this problem."
+    },
+    "guardrails": {
+      "invalid_citations": [],
+      "missing_citations": false,
+      "unsupported_promises": [],
+      "unknown_error_codes": [
+        "E12"
+      ],
+      "low_evidence": false,
+      "top_score": 0.3122,
+      "conflicts": []
+    },
+    "review": {
+      "verdict": "ESCALATE",
+      "issues": [
+        {
+          "kind": "insufficient_evidence",
+          "detail": "Error code E12 is not documented in any indexed document."
+        }
+      ],
+      "feedback_to_troubleshooter": "",
+      "escalation_reason": "Error code(s) not documented anywhere: ['E12']",
+      "limitation_for_customer": "Error code E12 does not appear in any Nimbus R7 document I have access to, so I can't give you a verified fix."
+    },
+    "revision_count": 0,
+    "status": "rejected_by_human",
+    "final_answer": "A Nimbus support specialist reviewed your case and will contact you directly to resolve it. No automated answer was sent because it could not be verified.\n\n_Reviewed by a Nimbus support specialist (Demo Specialist), ticket T-2F153F._",
+    "citations": [],
+    "ticket_id": "T-2F153F",
+    "human_decision": {
+      "action": "reject",
+      "text": "",
+      "reviewer": "Demo Specialist"
+    },
+    "trace": [
+      {
+        "agent": "Triage Agent",
+        "action": "classified request",
+        "summary": "category=error_code, error_codes=['E12'], demands=[] -> troubleshoot",
+        "ms": 0,
+        "data": {
+          "triage": {
+            "category": "error_code",
+            "product_model": null,
+            "error_codes": [
+              "E12"
+            ],
+            "purchase_info": null,
+            "symptoms": "The app shows error E12 and the robot won't start. What does it mean?",
+            "customer_demands": [],
+            "needs_clarification": false,
+            "clarifying_question": null,
+            "search_query": "E12 The app shows error E12 and the robot won't start. What does it mean?",
+            "reasoning": "Customer reports error code(s) E12."
+          }
+        }
+      },
+      {
+        "agent": "Troubleshooting Agent",
+        "action": "retrieved evidence and drafted answer",
+        "summary": "6 passages retrieved; cited []",
+        "ms": 7,
+        "data": {
+          "draft": {
+            "answer": "I could not find a documented solution for this problem in the Nimbus R7 documentation.",
+            "used_sources": [],
+            "limitations": "The documentation does not contain a procedure that matches this problem."
+          },
+          "sources": [
+            "S1: User Manual p.5 §5. Error Codes and Troubleshooting (0.31)",
+            "S2: User Manual p.8 §7.3 Support Channels (0.31)",
+            "S3: User Manual p.2 §2.3 Buttons and Indicators (0.22)",
+            "S4: Service Bulletin SB-07 p.2 §3. Applicability (0.21)",
+            "S5: User Manual p.8 §7.1 Before You Contact Support (0.21)",
+            "S6: Service Bulletin SB-07 p.1 §1. Issue Description (0.20)"
+          ],
+          "failure_injected": false
+        }
+      },
+      {
+        "agent": "Policy Reviewer Agent",
+        "action": "verdict ESCALATE",
+        "summary": "Error code E12 is not documented in any indexed document.",
+        "ms": 6,
+        "data": {
+          "review": {
+            "verdict": "ESCALATE",
+            "issues": [
+              {
+                "kind": "insufficient_evidence",
+                "detail": "Error code E12 is not documented in any indexed document."
+              }
+            ],
+            "feedback_to_troubleshooter": "",
+            "escalation_reason": "Error code(s) not documented anywhere: ['E12']",
+            "limitation_for_customer": "Error code E12 does not appear in any Nimbus R7 document I have access to, so I can't give you a verified fix."
+          },
+          "guardrails": [
+            "Error code(s) not documented anywhere: ['E12']"
+          ]
+        }
+      },
+      {
+        "agent": "Escalation",
+        "action": "created human-review ticket",
+        "summary": "ticket T-2F153F: Error code(s) not documented anywhere: ['E12']",
+        "ms": 8,
+        "data": {
+          "ticket_id": "T-2F153F"
+        }
+      },
+      {
+        "agent": "Human Reviewer",
+        "action": "decision: reject",
+        "summary": "Demo Specialist rejectd ticket T-2F153F",
+        "ms": 0,
+        "data": {
+          "decision": {
+            "action": "reject",
+            "text": "",
+            "reviewer": "Demo Specialist"
+          }
+        }
+      },
+      {
+        "agent": "Responder",
+        "action": "sent final answer",
+        "summary": "status=rejected_by_human",
+        "ms": 0,
+        "data": {}
+      }
+    ],
+    "thread_id": "8f268c050b354b899be80ade62f96a3a",
+    "awaiting_human": false
+  }
+}
